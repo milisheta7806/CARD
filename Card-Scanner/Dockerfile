@@ -3,6 +3,7 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
+# Native libraries required by image processing, QR scanning and OCR
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libzbar0 \
     libgl1 \
