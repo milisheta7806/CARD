@@ -1,6 +1,4 @@
-
 FROM python:3.12-slim
-
 WORKDIR /app
 
 # Native libraries required by image processing, QR scanning and OCR
